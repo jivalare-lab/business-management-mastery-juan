@@ -10,6 +10,8 @@ Abre **Estudiar.html** en un navegador de escritorio. Es un archivo autónomo: p
 
 ## Contenido
 
+- Business Battle: partidas de 60 segundos, puntos, combos, rachas y récord local para retarse por turnos en el mismo dispositivo.
+- Rangos Fundador → Emprendedor → Estratega → CEO, con XP basados en dominio actual.
 - Seis lecciones que cubren los seis objetivos comunicados por el profesor.
 - Ruta de seis misiones con indicadores de dominio basados en preguntas y una meta de 80%; ninguna lección está bloqueada.
 - 42 tarjetas con cola de repaso.
